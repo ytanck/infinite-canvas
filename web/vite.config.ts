@@ -58,6 +58,12 @@ export default defineConfig({
                 secure: false,
                 rewrite: (path) => path.replace(/^\/bailian/, ""),
             },
+            "/ark": {
+                target: "https://ark.cn-beijing.volces.com",
+                changeOrigin: true,
+                secure: false,
+                rewrite: (path) => path.replace(/^\/ark/, ""),
+            },
         },
     },
 });

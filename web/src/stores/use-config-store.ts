@@ -65,8 +65,8 @@ export const CONFIG_STORE_KEY = "infinite-canvas:ai_config_store";
 const CHANNEL_MODEL_SEPARATOR = "::";
 const OPENAI_BASE_URL = "https://api.openai.com";
 const GEMINI_BASE_URL = "https://generativelanguage.googleapis.com";
-const DASHSCOPE_BASE_URL = "https://dashscope.aliyuncs.com";
-const ARK_BASE_URL = "https://ark.cn-beijing.volces.com/api/v3";
+const DASHSCOPE_BASE_URL = "/bailian"; // https://dashscope.aliyuncs.com
+const ARK_BASE_URL = "/ark/api/v3"; // https://ark.cn-beijing.volces.com/api/v3
 
 export const defaultConfig: AiConfig = {
     channelMode: "local",
